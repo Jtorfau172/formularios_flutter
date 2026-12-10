@@ -1,17 +1,54 @@
-# formulario
+<div align="center">
 
-A new Flutter project.
+# 📝 Formularios Flutter: Ofertas de empleo
 
-## Getting Started
+**App en Flutter con login, formulario de oferta de empleo y pantalla de detalle, centrada en la validación y la navegación.**
 
-This project is a starting point for a Flutter application.
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
-A few resources to get you started if this is your first Flutter project:
+</div>
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📋 Descripción
+
+Ejercicio de la asignatura *Desarrollo de Interfaces* (2º DAM), inspirado en un portal de empleo. El usuario inicia sesión, rellena una oferta de trabajo y ve el resumen en una pantalla de detalle.
+
+## 📱 Pantallas
+
+```mermaid
+flowchart LR
+    L[🔐 Login] -->|datos válidos| F[📝 Formulario de oferta]
+    F -->|al menos una tecnología| D[📄 Detalle de la oferta]
+```
+
+| Pantalla | Archivo | Qué hace |
+|---|---|---|
+| **Login** | `lib/login_screen.dart` | `Form` con validación de usuario y contraseña, y aviso con `SnackBar` |
+| **Formulario** | `lib/job_form_screen.dart` | Puesto (`TextFormField`), trabajo remoto (`SwitchListTile`), experiencia en Android, iOS o Flutter (`CheckboxListTile`) y rango de salario (`RangeSlider`) |
+| **Detalle** | `lib/detail_screen.dart` | Muestra los datos recibidos de la pantalla anterior |
+
+## 🧩 Conceptos que practica
+
+- Formularios con `GlobalKey<FormState>` y validadores
+- Validación personalizada: obliga a marcar al menos una tecnología
+- Navegación entre pantallas con `Navigator.push`, pasando datos
+
+## ▶️ Cómo ejecutarlo
+
+```bash
+git clone https://github.com/Jtorfau172/formularios_flutter.git
+cd formularios_flutter
+flutter pub get
+flutter run
+```
+
+---
+
+<div align="center">
+
+Hecho por **[José Alberto Toro](https://github.com/Jtorfau172)** · 2º DAM
+
+</div>
